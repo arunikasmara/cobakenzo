@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kumon Surprise</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    #logo {
+      width: 300px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    #logo:hover {
+      transform: scale(1.1);
+    }
+
+    .running-text {
+      position: absolute;
+      white-space: nowrap;
+      font-size: 40px;
+      font-weight: bold;
+      color: blue;
+      animation: moveText 2s linear infinite;
+    }
+
+    @keyframes moveText {
+      from {
+        transform: translateX(100%);
+      }
+      to {
+        transform: translateX(-100%);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- GANTI src DENGAN LINK LOGO KUMON YANG KAMU MAU -->
+  <img 
+    id="logo" 
+    src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Kumon_logo.svg" 
+    alt="Kumon Logo"
+  >
+
+  <script>
+    const logo = document.getElementById("logo");
+
+    logo.addEventListener("click", function() {
+      const text = document.createElement("div");
+      text.classList.add("running-text");
+      text.innerText = "kenzo jangan bete mulu ";
+      document.body.appendChild(text);
+    });
+  </script>
+
+</body>
+</html>
